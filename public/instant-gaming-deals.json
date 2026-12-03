@@ -1,264 +1,248 @@
 {
-  "last_update": "2026-12-02T01:38:13+00:00",
+  "last_update": "2026-12-03T06:35:46+00:00",
   "hero": [
     {
-      "title": "Warhammer 40,000: Dawn of War IV Commander Edition",
-      "price": "$63.18",
-      "discount": "-30%",
-      "image": "https://gaming-cdn.com/img/products/22688/hcover/1920x620/22688.jpg?v=1795617385",
-      "url": "https://www.instant-gaming.com/en/22688-buy-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/"
+      "title": "",
+      "price": "",
+      "discount": "",
+      "image": "https://gaming-cdn.com/images/marketing/banners/412/homepage/en/1920x620/homepage-en.jpg?v=1796279736",
+      "url": "https://www.instant-gaming.com/en/discord/"
     }
   ],
   "trending": [
     {
       "title": "Grand Theft Auto VI - XBOX Series X|S",
-      "price": "$70.80",
+      "price": "$70.50",
       "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
       "release": null
     },
     {
       "title": "Phantom Blade Zero - PC (Steam)",
-      "price": "$49.56",
-      "discount": "-17%",
-      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796173200",
+      "price": "$49.35",
+      "discount": "-18%",
+      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/14205-buy-phantom-blade-zero-pc-steam/",
       "release": null
     },
     {
       "title": "Call of Duty: Modern Warfare 4 - PC & XBOX Series X|S (Microsoft Store)",
-      "price": "$56.20",
+      "price": "$55.97",
       "discount": "-36%",
-      "image": "https://gaming-cdn.com/images/products/16809/380x218/call-of-duty-modern-warfare-4-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/16809/380x218/call-of-duty-modern-warfare-4-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/16809-buy-call-of-duty-modern-warfare-4-xbox-series-x-s-pc-microsoft-store/",
       "release": null
     },
     {
+      "title": "Blind Descent - PC (Steam)",
+      "price": "$10.84",
+      "discount": "-32%",
+      "image": "https://gaming-cdn.com/images/products/19969/380x218/blind-descent-pc-steam-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/19969-buy-blind-descent-pc-steam/",
+      "release": null
+    },
+    {
+      "title": "Dragon Quest Monsters: The Withered World Deluxe Edition - PC (Steam)",
+      "price": "$80.27",
+      "discount": "-16%",
+      "image": "https://gaming-cdn.com/images/products/23344/380x218/dragon-quest-monsters-the-withered-world-deluxe-edition-pc-steam-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/23344-buy-dragon-quest-monsters-the-withered-world-deluxe-edition-pc-steam/",
+      "release": null
+    },
+    {
+      "title": "Crimson Desert Enhanced: Charting the Unknown - PC & Mac (Steam)",
+      "price": "$21.47",
+      "discount": "-14%",
+      "image": "https://gaming-cdn.com/images/products/23880/380x218/crimson-desert-enhanced-charting-the-unknown-pc-mac-steam-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/23880-buy-crimson-desert-enhanced-charting-the-unknown-pc-mac-steam/",
+      "release": null
+    },
+    {
       "title": "Probably Stolen - Cyberpunk Shopkeeper Sim - PC (Steam)",
-      "price": "$11.43",
+      "price": "$11.38",
       "discount": "-43%",
-      "image": "https://gaming-cdn.com/images/products/23573/380x218/probably-stolen-cyberpunk-shopkeeper-sim-pc-steam-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/23573/380x218/probably-stolen-cyberpunk-shopkeeper-sim-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/23573-buy-probably-stolen-cyberpunk-shopkeeper-sim-pc-steam/",
       "release": null
     },
     {
       "title": "WARDOGS - PC (Steam)",
-      "price": "$32.56",
+      "price": "$32.43",
       "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/21740/380x218/wardogs-pc-steam-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/21740/380x218/wardogs-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/21740-buy-wardogs-pc-steam/",
       "release": null
     },
     {
-      "title": "CONTROL Resonant Digital Deluxe Edition - PC (Steam)",
-      "price": "$40.30",
-      "discount": "-42%",
-      "image": "https://gaming-cdn.com/images/products/23785/380x218/control-resonant-digital-deluxe-edition-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/23785-buy-control-resonant-digital-deluxe-edition-pc-steam/",
-      "release": null
-    },
-    {
       "title": "over the hill - PC (Steam)",
-      "price": "$13.93",
+      "price": "$13.88",
       "discount": "-44%",
-      "image": "https://gaming-cdn.com/images/products/19403/380x218/over-the-hill-pc-steam-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/19403/380x218/over-the-hill-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/19403-buy-over-the-hill-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Casualties: Unknown - PC (Steam)",
-      "price": "$13.06",
-      "discount": "-43%",
-      "image": "https://gaming-cdn.com/images/products/22436/380x218/casualties-unknown-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/22436-buy-casualties-unknown-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Disney Dreamlight Valley: The Keepsake Sea - Deluxe Edition - PC (Steam)",
-      "price": "$32.67",
-      "discount": "-34%",
-      "image": "https://gaming-cdn.com/images/products/24623/380x218/disney-dreamlight-valley-the-keepsake-sea-deluxe-edition-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/24623-buy-disney-dreamlight-valley-the-keepsake-sea-deluxe-edition-pc-steam/",
       "release": null
     }
   ],
   "preorders": [
     {
-      "title": "Warhammer 40,000: Dawn of War IV - PC (Steam)",
-      "price": "$42.48",
-      "discount": "-29%",
-      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
-      "release": "Pre-order\n                    \n\n                        Tomorrow"
-    },
-    {
-      "title": "Dragon Quest Monsters: The Withered World Deluxe Edition + Advanced access - PC (Steam)",
-      "price": "$80.61",
-      "discount": "-15%",
-      "image": "https://gaming-cdn.com/images/products/23344/380x218/dragon-quest-monsters-the-withered-world-deluxe-edition-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/23344-buy-dragon-quest-monsters-the-withered-world-deluxe-edition-pc-steam/",
-      "release": "Pre-order\n                    \n\n                        Tomorrow"
-    },
-    {
-      "title": "Edge of Memories - Digital Deluxe Edition - PC (Steam)",
-      "price": "$30.49",
-      "discount": "-38%",
-      "image": "https://gaming-cdn.com/images/products/24204/380x218/edge-of-memories-digital-deluxe-edition-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/24204-buy-edge-of-memories-digital-deluxe-edition-pc-steam/",
-      "release": "Pre-order\n                    \n\n                        Tomorrow"
-    },
-    {
-      "title": "Metro 2039 Deluxe Edition - PC (Steam)",
-      "price": "$76.25",
-      "discount": "-24%",
-      "image": "https://gaming-cdn.com/images/products/24315/380x218/metro-2039-deluxe-edition-pc-steam-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/24315-buy-metro-2039-deluxe-edition-pc-steam/",
-      "release": "Pre-order\n                    \n\n                         3 February 2027"
+      "title": "Dragon Quest Monsters: The Withered World - PC (Steam)",
+      "price": "$51.52",
+      "discount": "-14%",
+      "image": "https://gaming-cdn.com/images/products/22734/380x218/dragon-quest-monsters-the-withered-world-pc-steam-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/22734-buy-dragon-quest-monsters-the-withered-world-pc-steam/",
+      "release": "Pre-order\n                    \n\n                        Yesterday"
     },
     {
       "title": "Attack on Titan 3 - A.O.T.3 Digital Deluxe Edition + Advanced access - XBOX Series X|S",
-      "price": "$76.25",
+      "price": "$75.93",
       "discount": "-22%",
-      "image": "https://gaming-cdn.com/images/products/24682/380x218/attack-on-titan-3-a-o-t-3-digital-deluxe-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/24682/380x218/attack-on-titan-3-a-o-t-3-digital-deluxe-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/24682-buy-attack-on-titan-3-a-o-t-3-digital-deluxe-edition-xbox-series-x-s-microsoft-store/",
-      "release": "Pre-order\n                    \n\n                        In 8 days"
+      "release": "Pre-order\n                    \n\n                        In 3 days"
     },
     {
-      "title": "Fable - PC & XBOX Series X|S (Microsoft Store)",
-      "price": "$53.37",
+      "title": "Arizona Sunshine Deluxe Edition + Advanced access - PC (Steam)",
+      "price": "$20.06",
+      "discount": "-33%",
+      "image": "https://gaming-cdn.com/images/products/24310/380x218/arizona-sunshine-deluxe-edition-pc-steam-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/24310-buy-arizona-sunshine-deluxe-edition-pc-steam/",
+      "release": "Pre-order\n                    \n\n                        20 January 2027"
+    },
+    {
+      "title": "Fable Premium Edition + Advanced access - PC & XBOX Series X|S (Microsoft Store)",
+      "price": "$75.71",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/22985/380x218/fable-pc-xbox-series-x-s-microsoft-store-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/22985-buy-fable-pc-xbox-series-x-s-microsoft-store/",
+      "image": "https://gaming-cdn.com/images/products/22994/380x218/fable-premium-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/22994-buy-fable-premium-edition-xbox-series-x-s-pc-microsoft-store/",
       "release": "Pre-order\n                    \n\n                        22 February 2027"
     }
   ],
   "bestsellers": [
     {
       "title": "PlayStation Store gift card 10$",
-      "price": "$9.25",
-      "discount": "-8%",
-      "image": "https://gaming-cdn.com/images/products/4620/380x218/playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states-cover.jpg?v=1796173200",
+      "price": "$9.32",
+      "discount": "-7%",
+      "image": "https://gaming-cdn.com/images/products/4620/380x218/playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/4620-buy-playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states/",
       "release": null
     },
     {
       "title": "Warhammer 40,000: Dawn of War IV - PC (Steam)",
-      "price": "$42.48",
-      "discount": "-29%",
-      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796173200",
+      "price": "",
+      "discount": "",
+      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
       "release": null
     },
     {
-      "title": "Warhammer 40,000: Dawn of War IV Commander Edition + Advanced access - PC (Steam)",
-      "price": "$63.18",
-      "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/22688/380x218/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796173200",
+      "title": "Warhammer 40,000: Dawn of War IV Commander Edition - PC (Steam)",
+      "price": "",
+      "discount": "",
+      "image": "https://gaming-cdn.com/images/products/22688/380x218/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/22688-buy-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/",
       "release": null
     },
     {
-      "title": "Grand Theft Auto VI - XBOX Series X|S",
-      "price": "$70.80",
-      "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
-      "release": null
-    },
-    {
-      "title": "Grand Theft Auto V Enhanced - PC (Rockstar)",
-      "price": "$10.67",
-      "discount": "-64%",
-      "image": "https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/",
-      "release": null
-    },
-    {
       "title": "Roblox - 1000 Robux",
-      "price": "$11.43",
+      "price": "$11.38",
       "discount": "-12%",
-      "image": "https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/22952-buy-roblox-1000-robux-pc/",
       "release": null
     },
     {
+      "title": "Grand Theft Auto V Enhanced - PC (Rockstar)",
+      "price": "$10.62",
+      "discount": "-65%",
+      "image": "https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/",
+      "release": null
+    },
+    {
+      "title": "Grand Theft Auto VI - XBOX Series X|S",
+      "price": "$70.50",
+      "discount": "-19%",
+      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
+      "release": null
+    },
+    {
       "title": "Minecraft: Java & Bedrock Edition - PC",
-      "price": "$17.42",
+      "price": "$17.35",
       "discount": "-47%",
-      "image": "https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/442-buy-minecraft-java-and-bedrock-edition-pc/",
       "release": null
     },
     {
       "title": "Red Dead Redemption 2: Ultimate Edition - PC (Rockstar)",
-      "price": "$18.95",
+      "price": "$18.87",
       "discount": "-81%",
-      "image": "https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/5653-buy-red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar/",
       "release": null
     },
     {
       "title": "Grand Theft Auto VI Ultimate Edition - XBOX Series X|S",
-      "price": "$86.06",
+      "price": "$85.69",
       "discount": "-21%",
-      "image": "https://gaming-cdn.com/images/products/23073/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796173200",
+      "image": "https://gaming-cdn.com/images/products/23073/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/",
       "release": null
     },
     {
       "title": "Phantom Blade Zero - PC (Steam)",
-      "price": "$49.56",
-      "discount": "-17%",
-      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796173200",
+      "price": "$49.35",
+      "discount": "-18%",
+      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796277600",
       "url": "https://www.instant-gaming.com/en/14205-buy-phantom-blade-zero-pc-steam/",
       "release": null
     },
     {
-      "title": "EA Sports FC 27 - 5900 FC Points - XBOX One & XBOX Series X|S",
-      "price": "$43.02",
-      "discount": "-21%",
-      "image": "https://gaming-cdn.com/images/products/23881/380x218/ea-sports-fc-27-5900-fc-points-xbox-one-xbox-series-x-s-microsoft-store-cover.jpg?v=1796173200",
-      "url": "https://www.instant-gaming.com/en/23881-buy-ea-sports-fc-27-5900-fc-points-xbox-one-xbox-series-x-s-microsoft-store/",
+      "title": "Steam Gift Card 20$ (Steam)",
+      "price": "$19.77",
+      "discount": "-1%",
+      "image": "https://gaming-cdn.com/images/products/1047/380x218/steam-gift-card-20-20-card-pc-mac-game-steam-united-states-cover.jpg?v=1796277600",
+      "url": "https://www.instant-gaming.com/en/1047-buy-steam-gift-card-20-20-card-pc-mac-game-steam-united-states/",
       "release": null
     }
   ],
   "reviews": [
     {
-      "game": "WheelMates",
-      "game_image": "https://gaming-cdn.com/images/products/21693/450x258/wheelmates-pc-steam-cover.jpg?v=1796173200",
-      "game_url": "https://www.instant-gaming.com/en/21693-buy-wheelmates-pc-steam/",
-      "user": "gamer-9b2e73",
+      "game": "Loftia",
+      "game_image": "https://gaming-cdn.com/images/products/24352/450x258/loftia-pc-mac-steam-cover.jpg?v=1796277600",
+      "game_url": "https://www.instant-gaming.com/en/24352-buy-loftia-pc-mac-steam/",
+      "user": "gamer-a4ff963",
       "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
-      "sentiment": "dislike",
-      "content": "Hello,\n\n\n\nI first came across the game on Instagram, and after watching some gameplay, my friend and I were really excited to give it a try.\n\n\n\nHowever, once we got the controllers in our hands, the game felt surprisingly empty.\n\n\n\nThe car controls feel quite heavy, and most of the level design seems to revolve around collecting shiny little balls. The puzzles and challenges are also very simple and repetitive. There isn't much variety in the gameplay, and most of the experience feels like driving from one point to another.\n\n\n\nThat could work well in a driving game, but unfortunately, the driving itself doesn't feel particularly satisfying. In other driving games, you can really feel the power, speed and weight of the vehicle. Here, that feedback is missing, which makes the driving less enjoyable than it could be.\n\n\n\nAt times, it feels like the game is trying too hard to follow the formula of It Takes Two, but without offering the same variety of creative ideas and gameplay mechanics.\n\n\n\nI genuinely like the concept, and I think there is a lot of potential here. I would love to see the developers focus more on making the driving experience enjoyable and satisfying, while introducing more activities and challenges that really take advantage of the fact that you are playing as a toy car.\n\n\n\nRather than simply replacing a character with a car in a familiar platforming formula, I think the game could become much more original by building its gameplay around what makes controlling a little car interesting and fun.\n\n\n\nI hope the developers continue working on it, because I would really like to see this concept reach its full potential!"
+      "sentiment": "like",
+      "content": "I really enjoy this game. There is so much to do. From quests to creating well alot of things to caring for others and the environment. It is a adorable little game with likeable characters and a great way to meet people from around the world. Have fun!"
     },
     {
-      "game": "Car Service Together",
-      "game_image": "https://gaming-cdn.com/images/products/20762/450x258/car-service-together-pc-steam-cover.jpg?v=1796173200",
-      "game_url": "https://www.instant-gaming.com/en/20762-buy-car-service-together-pc-steam/",
-      "user": "Heaven",
+      "game": "Casualties: Unknown",
+      "game_image": "https://gaming-cdn.com/images/products/22436/450x258/casualties-unknown-pc-steam-cover.jpg?v=1796277600",
+      "game_url": "https://www.instant-gaming.com/en/22436-buy-casualties-unknown-pc-steam/",
+      "user": "Pumped22yt",
+      "avatar": "https://gaming-cdn.com/images/avatars/31659435-1793026976.jpg",
+      "sentiment": "like",
+      "content": "I highly recommend this game in every aspect.\n\n\n\nI've never been a 'good' gamer. The game I'm best at is Geometry Dash, but that's because I have 1,000 hours on it. And when you first play C:U, you're like \"uuuhhh, this is confusing, hard, and the health panel is INSANE, how do they expect me to remember all that?\" But if you play for just 1 hour, you'll realize it's actually not that complicated. I know it looks hard and probably will be the first few runs, but once you actually get into it, It's not bad at all (and that's coming from someone who can't get past the second shelter on rain world.)\n\n\n\nThere is one thing that bugs me. I showed this game to one of my friends and he's been bugging me about it ever since. Calling it a, and I quote \"furry torture simulator.\" (You know who you are.) I know that's just because he hasn't actually played it yet, but it's still annoying.\n\n\n\nThe gameplay loop is ADDICTING. I know it seems sort of repetitive, but rest assured, it isn't. each map is randomly generated with new layouts, recourses, and pods each round. Just the crafting system alone is fun, let alone the rest of the game. \n\n\n\nAnother thing I love about this game is the lore. You're an unlucky contender called an \"experiment\" otherwise known as Expie. You go to a different planet known as \"the Blue World\" (correct me if I'm wrong) and are trying to retrieve a special technology from the core of the planet. I won't spoil anymore, but it goes deep. Not as deep as fnaf or something like that, but it does go.\n\n\n\nI personally don't like furries. Period. You're not changing my mind (CASON). But this game doesn't make it feel like that. It feels like you're a creature trying to survive. an Expie is a genetically modified version of a fox, rat, and human. So I a way I 'guess' it is a form of furry, but the game really doesn't try to push that message.\n\n\n\nAll together, I love Casualties: Unknown and I think you should get it too. But if you want to be sure, you can play the demo on Steam first. (Although everyone I have shown it to loves it) >self promotion here<"
+    },
+    {
+      "game": "Minecraft: Java & Bedrock Edition",
+      "game_image": "https://gaming-cdn.com/images/products/442/450x258/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796277600",
+      "game_url": "https://www.instant-gaming.com/en/442-buy-minecraft-java-and-bedrock-edition-pc/",
+      "user": "gamer-b8422ee",
       "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
-      "sentiment": "dislike",
-      "content": "15€ pour un jeu de 6 GO ?\n\n\n\nContenu très pauvre, traduction aléatoire, aucune animation de livraison, ni d'interaction client, consommable mal traduit, ce qui rend le jeu difficilement compréhensible !\n\n\n\nJ'ai mal au Q d'avoir dépenser 16€ pour une early accès aussi vide !\n\n\n\nNe le prenez pas !!"
+      "sentiment": "like",
+      "content": "Got Minecraft: Java & Bedrock Edition at an awesome price! The key was delivered instantly right after payment, and redeeming it on my Microsoft account was super smooth and hassle-free. Having both Java and Bedrock together is great, especially for jumping into multiplayer servers or playing with friends across different platforms. Definitely recommend buying from Instant Gaming—fast, reliable, and 100% legit!"
     },
     {
-      "game": "Avowed",
-      "game_image": "https://gaming-cdn.com/images/products/7367/450x258/avowed-pc-steam-cover.jpg?v=1796173200",
-      "game_url": "https://www.instant-gaming.com/en/7367-buy-avowed-pc-steam/",
-      "user": "kraibse",
-      "avatar": "https://gaming-cdn.com/images/avatars/5038554-1627678578.jpg",
+      "game": "Elite Dangerous: Deluxe Edition",
+      "game_image": "https://gaming-cdn.com/images/products/6631/450x258/elite-dangerous-deluxe-edition-deluxe-edition-pc-game-steam-cover.jpg?v=1796277600",
+      "game_url": "https://www.instant-gaming.com/en/6631-buy-elite-dangerous-deluxe-edition-deluxe-edition-pc-game-steam/",
+      "user": "gamer-f5d28aa",
+      "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
       "sentiment": "like",
-      "content": "Avowed feels like the spiritual successor to Skyrim meeting Baldur's Gate 3.\n\n\n\nIt borrow a few game-mechanics while bringing an absolute glory of a magic and combat system. Never before was I able to dual-wield a pistol and magic as smoothly as this.\n\n\n\nThe story and world-building add so much to the immersion that I can overlook the NPCs barely moving around. It's one of those games that just stick with you. It's also well-optimized. Can only recommend anyone playing this game since there sadly won't be another one."
-    },
-    {
-      "game": "Grand Theft Auto V Enhanced",
-      "game_image": "https://gaming-cdn.com/images/products/4211/450x258/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796173200",
-      "game_url": "https://www.instant-gaming.com/en/4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/",
-      "user": "Arnoldus",
-      "avatar": "https://gaming-cdn.com/images/avatars/26099122-1748017158.jpg",
-      "sentiment": "like",
-      "content": "Best game of all time had so much fun on the game with the boys! and now that gta 6 released i got 1 final message:\n\nMicheal you enjoy your retirement, Franklin be yourself and Trevor... you stay out of trouble ya big goof."
+      "content": "jeu incroyable, ne conviens pas à tout le monde, je l'achète sur instant pour le faire tester à des potes et ils ont tous kiffé, je vous conseil de voir ces deux vidéo pour voir le jeu si vous êtes dubitatifs, \n\nLa vidéo de Rispown,\n\nLa vidéo de Aiku sur la plus longue expédition du jeu vidéo (en parlant d'élite) \n\nVous pouvez aller les voir tranquillement parce que même si elle vous raconte l'histoire ça ne sera pas vraiment du spoil puisque vous n'aller pas vivre ce qu'il s'est passé, parce que c'est les joueurs qui tiennent la plume."
     }
   ],
   "weekly_deals": []
