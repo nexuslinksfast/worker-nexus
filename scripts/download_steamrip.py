@@ -3,14 +3,15 @@ import json
 import re
 import sys
 import time
+import uuid
 from urllib.parse import urlparse, urljoin, urlencode
 import requests
 from bs4 import BeautifulSoup
 
 # --- CONFIGURACIÓN ---
 BASE_URL = "https://steamrip.com"
-FLARESOLVERR_URL = "http://localhost:8191/v1"
-FLARESOLVERR_HEALTH_URL = "http://localhost:8191/health"
+FLARESOLVERR_URL = os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
+FLARESOLVERR_HEALTH_URL = FLARESOLVERR_URL.replace("/v1", "/health")
 OUTPUT_FILE = "public/steamrip.json"
 
 # Secciones
@@ -45,12 +46,42 @@ def check_flaresolverr():
         return False
 
 
-def get_page_and_session_via_flaresolverr(url):
+def create_flaresolverr_session(session_id=None):
+    sid = session_id or f"steamrip_{uuid.uuid4().hex[:8]}"
+    payload = {
+        "cmd": "sessions.create",
+        "session": sid,
+    }
+    try:
+        r = requests.post(FLARESOLVERR_URL, json=payload, timeout=60).json()
+        if r.get("status") == "ok":
+            return r.get("session") or sid
+    except Exception as e:
+        print(f"      [!] No se pudo crear sesión persistente en FlareSolverr: {e}")
+    return None
+
+
+def destroy_flaresolverr_session(session_id):
+    if not session_id:
+        return
+    try:
+        requests.post(
+            FLARESOLVERR_URL,
+            json={"cmd": "sessions.destroy", "session": session_id},
+            timeout=30,
+        )
+    except Exception:
+        pass
+
+
+def get_page_and_session_via_flaresolverr(url, fs_session=None):
     payload = {
         "cmd": "request.get",
         "url": url,
         "maxTimeout": 60000,
     }
+    if fs_session:
+        payload["session"] = fs_session
     try:
         response = requests.post(FLARESOLVERR_URL, json=payload, timeout=90)
         res = response.json()
@@ -66,7 +97,7 @@ def get_page_and_session_via_flaresolverr(url):
         return "", [], ""
 
 
-def flaresolverr_post(url, data):
+def flaresolverr_post(url, data, fs_session=None):
     """
     Hace un POST a través de FlareSolverr (útil si Cloudflare bloquea a requests).
     Devuelve el cuerpo de la respuesta como texto plano (sin el <pre> que mete el navegador).
@@ -77,6 +108,8 @@ def flaresolverr_post(url, data):
         "postData": urlencode(data, doseq=True),
         "maxTimeout": 60000,
     }
+    if fs_session:
+        payload["session"] = fs_session
     try:
         r = requests.post(FLARESOLVERR_URL, json=payload, timeout=90).json()
         if r.get("status") != "ok":
@@ -91,6 +124,42 @@ def flaresolverr_post(url, data):
     except Exception as e:
         print(f"      [x] Error en POST vía FlareSolverr: {e}")
         return ""
+
+
+def sync_session_from_flaresolverr(session, cookies, user_agent):
+    if user_agent:
+        session.headers.update({"User-Agent": user_agent})
+    for cookie in cookies:
+        session.cookies.set(
+            cookie["name"],
+            cookie["value"],
+            domain=cookie.get("domain"),
+        )
+
+
+def fetch_game_page(session, url, fs_session, force_flaresolverr=False, timeout=15):
+    """
+    Obtiene el HTML de una página de juego.
+    Si `force_flaresolverr` es True o `requests` recibe 403/503/'just a moment',
+    usa la sesión persistente de FlareSolverr.
+    Devuelve (html, status_or_source, used_flaresolverr).
+    """
+    if not force_flaresolverr:
+        response = session.get(url, timeout=timeout)
+        text = response.text or ""
+        blocked = (
+            response.status_code in (403, 503)
+            or "just a moment" in text.lower()
+        )
+        if not blocked:
+            return text, response.status_code, False
+
+    html_fs, cookies_fs, ua_fs = get_page_and_session_via_flaresolverr(url, fs_session=fs_session)
+    if html_fs:
+        sync_session_from_flaresolverr(session, cookies_fs, ua_fs)
+        return html_fs, "flaresolverr", True
+
+    return "", "flaresolverr_failed", True
 
 
 # --- PARSEO Y AUXILIARES ---
@@ -204,7 +273,6 @@ def extract_block_config(html):
 
     for m in re.finditer(r'js_tie_block_(\d+)\s*=\s*', html):
         start = m.end()
-        # Saltar hasta la primera llave
         brace = html.find("{", start)
         if brace == -1 or brace - start > 5:
             continue
@@ -236,9 +304,7 @@ def build_ajax_payload(action, page_num, block_data):
     payload = {
         "action": action,
         "page": page_num,
-        "block": None,  # se elimina más abajo
     }
-    payload.pop("block")
 
     for k, v in block_data.items():
         if isinstance(v, (list, tuple)):
@@ -259,8 +325,6 @@ def parse_ajax_response(raw_text):
     """ Devuelve (html, hide_next) a partir de la respuesta del endpoint AJAX. """
     raw_text = raw_text.strip()
     data = raw_text
-    # Jannah a veces devuelve el JSON doblemente codificado (un string que contiene otro JSON),
-    # así que decodificamos hasta 3 veces mientras el resultado siga siendo un str.
     for _ in range(3):
         if not isinstance(data, str):
             break
@@ -274,18 +338,16 @@ def parse_ajax_response(raw_text):
         hide_next = bool(data.get("hide_next", False))
         return html_code, hide_next
 
-    # Si no era JSON, devolvemos el texto tal cual (podría ser HTML directo)
     return data if isinstance(data, str) else raw_text, False
 
 
-def fetch_recently_added_with_load_more(session, initial_html):
+def fetch_recently_added_with_load_more(session, initial_html, fs_session=None):
     """
     Extrae los juegos del bloque 'Recently Added' y simula la paginación AJAX
     del tema Jannah (action=tie_blocks_load_more).
     """
     soup = BeautifulSoup(initial_html, 'html.parser')
 
-    # 1. Localizar el contenedor exclusivo de "Recently Added"
     recent_section = None
     for wrapper in soup.find_all("div", class_="container-wrapper"):
         title_el = wrapper.find("h3")
@@ -307,19 +369,15 @@ def fetch_recently_added_with_load_more(session, initial_html):
 
     print(f"    └─ Inicial (Página 1): Encontrados {len(games)} juegos en 'Recently Added'.")
 
-    # 2. Comprobar que existe el botón Load More
     load_more_btn = target_container.find("a", class_="load-more-button")
     if not load_more_btn:
         print("    [!] No se encontró el botón 'Load More' en la sección Recently Added.")
         return games
 
-    # 3. La configuración NO está en el botón: está en un <script> (js_tie_block_XXXX)
     action = load_more_btn.get("data-action", "tie_blocks_load_more")
     block_data = extract_block_config(initial_html)
     if not block_data:
         print("    [!] No se encontró la configuración del bloque en el HTML.")
-        print("        Abre DevTools > Network > filtro 'admin-ajax.php', pulsa 'Load More'")
-        print("        y copia los campos block[...] que se envían.")
         return games
 
     session.headers.update({
@@ -329,7 +387,7 @@ def fetch_recently_added_with_load_more(session, initial_html):
         "Accept": "application/json, text/javascript, */*; q=0.01",
     })
 
-    use_flaresolverr_post = False  # se activa si requests es bloqueado por Cloudflare
+    use_flaresolverr_post = False
 
     page_num = 2
     for click_i in range(1, MAX_LOAD_MORE_CLICKS + 1):
@@ -357,7 +415,7 @@ def fetch_recently_added_with_load_more(session, initial_html):
                     break
 
             if use_flaresolverr_post:
-                raw_text = flaresolverr_post(AJAX_URL, ajax_payload)
+                raw_text = flaresolverr_post(AJAX_URL, ajax_payload, fs_session=fs_session)
                 if DEBUG_AJAX:
                     print(f"      [debug] (flaresolverr) body[:300]={raw_text[:300]!r}")
                 if not raw_text:
@@ -481,84 +539,101 @@ def main():
     print("[ok] FlareSolverr detectado.")
     existing_map = load_existing_json()
     session = requests.Session()
+    fs_session = create_flaresolverr_session()
+    if fs_session:
+        print(f"[ok] Sesión persistente de FlareSolverr activa: {fs_session}")
 
     collected_games = []
     seen_urls = set()
-
-    def apply_session(cookies, user_agent):
-        if user_agent:
-            session.headers.update({"User-Agent": user_agent})
-        for cookie in cookies:
-            session.cookies.set(cookie['name'], cookie['value'], domain=cookie.get('domain'))
-
-    # 1. Extraer juegos de /updated-games/
-    print(f"\n[*] Solicitando lista de actualizados a FlareSolverr: {UPDATED_GAMES_URL}")
-    html_updated, cookies, user_agent = get_page_and_session_via_flaresolverr(UPDATED_GAMES_URL)
-    if html_updated:
-        updated_list = extract_updated_games(html_updated)
-        print(f"[ok] Encontrados {len(updated_list)} juegos en /updated-games/")
-        for g in updated_list:
-            if g['url'] not in seen_urls:
-                seen_urls.add(g['url'])
-                collected_games.append(g)
-
-        apply_session(cookies, user_agent)
-
-    # 2. Extraer juegos de Recently Added en la Home (con hasta 3 clics en Load More)
-    print(f"\n[*] Solicitando juegos 'Recently Added' (Home + Load More) a FlareSolverr...")
-    html_home, home_cookies, home_ua = get_page_and_session_via_flaresolverr(HOME_URL)
-    if html_home:
-        # Usar también las cookies más recientes de la home (por si cambian)
-        apply_session(home_cookies, home_ua)
-
-        recently_added_list = fetch_recently_added_with_load_more(session, html_home)
-        print(f"[ok] Total capturado en 'Recently Added': {len(recently_added_list)} juegos.")
-        for g in recently_added_list:
-            if g['url'] not in seen_urls:
-                seen_urls.add(g['url'])
-                collected_games.append(g)
-
-    total_games = len(collected_games)
-    if total_games == 0:
-        print("[x] No se pudieron obtener juegos de ninguna de las fuentes.")
-        sys.exit(1)
-
-    print(f"\n[*] Procesando {total_games} juegos únicos conseguidos...")
-
-    # Limpiar cabeceras AJAX para las peticiones GET normales de cada juego
-    for h in ("X-Requested-With", "Origin", "Accept"):
-        session.headers.pop(h, None)
-
     updated_count = 0
     scraped_count = 0
     start_time = time.time()
 
-    for idx, game in enumerate(collected_games, 1):
-        game_key = clean_title(game['title'])
-        cached_item = existing_map.get(game_key)
+    try:
+        # 1. Extraer juegos de /updated-games/
+        print(f"\n[*] Solicitando lista de actualizados a FlareSolverr: {UPDATED_GAMES_URL}")
+        html_updated, cookies, user_agent = get_page_and_session_via_flaresolverr(
+            UPDATED_GAMES_URL, fs_session=fs_session
+        )
+        if html_updated:
+            updated_list = extract_updated_games(html_updated)
+            print(f"[ok] Encontrados {len(updated_list)} juegos en /updated-games/")
+            for g in updated_list:
+                if g['url'] not in seen_urls:
+                    seen_urls.add(g['url'])
+                    collected_games.append(g)
 
-        try:
-            response = session.get(game['url'], timeout=15)
-            if response.status_code == 200:
-                details = extract_post_details(response.text, game['title'])
+            sync_session_from_flaresolverr(session, cookies, user_agent)
 
-                if details["uris"]:
-                    if cached_item:
-                        updated_count += 1
-                        print(f"[{idx}/{total_games}] [ACTUALIZADO] {cached_item['title']} -> {details['title']} ({details['fileSize']})")
+        # 2. Extraer juegos de Recently Added en la Home (con hasta 3 clics en Load More)
+        print(f"\n[*] Solicitando juegos 'Recently Added' (Home + Load More) a FlareSolverr...")
+        html_home, home_cookies, home_ua = get_page_and_session_via_flaresolverr(
+            HOME_URL, fs_session=fs_session
+        )
+        if html_home:
+            sync_session_from_flaresolverr(session, home_cookies, home_ua)
+
+            recently_added_list = fetch_recently_added_with_load_more(
+                session, html_home, fs_session=fs_session
+            )
+            print(f"[ok] Total capturado en 'Recently Added': {len(recently_added_list)} juegos.")
+            for g in recently_added_list:
+                if g['url'] not in seen_urls:
+                    seen_urls.add(g['url'])
+                    collected_games.append(g)
+
+        total_games = len(collected_games)
+        if total_games == 0:
+            print("[x] No se pudieron obtener juegos de ninguna de las fuentes.")
+            sys.exit(1)
+
+        print(f"\n[*] Procesando {total_games} juegos únicos conseguidos...")
+
+        # Limpiar cabeceras AJAX para las peticiones GET normales de cada juego
+        for h in ("X-Requested-With", "Origin", "Accept"):
+            session.headers.pop(h, None)
+
+        force_flaresolverr_get = False
+
+        for idx, game in enumerate(collected_games, 1):
+            game_key = clean_title(game['title'])
+            cached_item = existing_map.get(game_key)
+
+            try:
+                page_html, status_or_source, used_fs = fetch_game_page(
+                    session,
+                    game['url'],
+                    fs_session=fs_session,
+                    force_flaresolverr=force_flaresolverr_get,
+                    timeout=15,
+                )
+                if used_fs and not force_flaresolverr_get:
+                    print("      [!] Cloudflare bloqueó requests en los detalles. Usando sesión FlareSolverr para el resto...")
+                    force_flaresolverr_get = True
+
+                if page_html and (status_or_source == "flaresolverr" or status_or_source == 200):
+                    details = extract_post_details(page_html, game['title'])
+
+                    if details["uris"]:
+                        if cached_item:
+                            updated_count += 1
+                            print(f"[{idx}/{total_games}] [ACTUALIZADO] {cached_item['title']} -> {details['title']} ({details['fileSize']})")
+                        else:
+                            scraped_count += 1
+                            print(f"[{idx}/{total_games}] [NUEVO] {details['title']} ({details['fileSize']})")
+
+                        existing_map[game_key] = details
                     else:
-                        scraped_count += 1
-                        print(f"[{idx}/{total_games}] [NUEVO] {details['title']} ({details['fileSize']})")
-
-                    existing_map[game_key] = details
+                        print(f"[{idx}/{total_games}] [!] Saltado (Sin enlaces utilizables): {game['title']}")
                 else:
-                    print(f"[{idx}/{total_games}] [!] Saltado (Sin enlaces utilizables): {game['title']}")
-            else:
-                print(f"[{idx}/{total_games}] [x] HTTP Error {response.status_code} en {game['title']}")
-        except Exception as e:
-            print(f"[{idx}/{total_games}] [x] Error en {game['title']}: {e}")
+                    print(f"[{idx}/{total_games}] [x] HTTP Error {status_or_source} en {game['title']}")
+            except Exception as e:
+                print(f"[{idx}/{total_games}] [x] Error en {game['title']}: {e}")
 
-        time.sleep(0.2)
+            if not force_flaresolverr_get:
+                time.sleep(0.2)
+    finally:
+        destroy_flaresolverr_session(fs_session)
 
     # Guardar resultados consolidados
     consolidated_results = list(existing_map.values())
