@@ -1,110 +1,110 @@
 {
-  "last_update": "2026-12-04T20:30:13+00:00",
+  "last_update": "2026-12-05T06:43:05+00:00",
   "hero": [
     {
       "title": "",
       "price": "",
       "discount": "",
-      "image": "https://gaming-cdn.com/images/marketing/banners/412/homepage/en/1920x620/homepage-en.jpg?v=1796416204",
+      "image": "https://gaming-cdn.com/images/marketing/banners/412/homepage/en/1920x620/homepage-en.jpg?v=1796452975",
       "url": "https://www.instant-gaming.com/en/discord/"
     }
   ],
   "trending": [
     {
       "title": "Warhammer 40,000: Dawn of War IV - PC (Steam)",
-      "price": "$42.16",
+      "price": "$42.25",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
       "release": null
     },
     {
-      "title": "Grand Theft Auto VI - XBOX Series X|S",
-      "price": "$70.27",
-      "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796414400",
-      "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
-      "release": null
-    },
-    {
       "title": "Ready or Not: The Fifth Gate - PC (Steam)",
-      "price": "$8.53",
-      "discount": "-15%",
-      "image": "https://gaming-cdn.com/images/products/24748/380x218/ready-or-not-the-fifth-gate-pc-steam-cover.jpg?v=1796414400",
+      "price": "$8.55",
+      "discount": "-14%",
+      "image": "https://gaming-cdn.com/images/products/24748/380x218/ready-or-not-the-fifth-gate-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/24748-buy-ready-or-not-the-fifth-gate-pc-steam/",
       "release": null
     },
     {
+      "title": "Grand Theft Auto VI - XBOX Series X|S",
+      "price": "$70.43",
+      "discount": "-19%",
+      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796450400",
+      "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
+      "release": null
+    },
+    {
       "title": "Phantom Blade Zero - PC (Steam)",
-      "price": "$49.18",
+      "price": "$49.30",
       "discount": "-18%",
-      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/14205-buy-phantom-blade-zero-pc-steam/",
       "release": null
     },
     {
       "title": "Barotrauma - Home & Harbor Expansion - PC & Mac (Steam)",
-      "price": "$12.96",
+      "price": "$12.99",
       "discount": "-35%",
-      "image": "https://gaming-cdn.com/images/products/24677/380x218/barotrauma-home-and-harbor-expansion-pc-mac-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/24677/380x218/barotrauma-home-and-harbor-expansion-pc-mac-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/24677-buy-barotrauma-home-and-harbor-expansion-pc-mac-steam/",
       "release": null
     },
     {
       "title": "Dragon Quest Monsters: The Withered World - PC (Steam)",
-      "price": "$51.35",
+      "price": "$51.46",
       "discount": "-14%",
-      "image": "https://gaming-cdn.com/images/products/22734/380x218/dragon-quest-monsters-the-withered-world-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/22734/380x218/dragon-quest-monsters-the-withered-world-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/22734-buy-dragon-quest-monsters-the-withered-world-pc-steam/",
       "release": null
     },
     {
+      "title": "WARDOGS - PC (Steam)",
+      "price": "$32.39",
+      "discount": "-19%",
+      "image": "https://gaming-cdn.com/images/products/21740/380x218/wardogs-pc-steam-cover.jpg?v=1796450400",
+      "url": "https://www.instant-gaming.com/en/21740-buy-wardogs-pc-steam/",
+      "release": null
+    },
+    {
       "title": "Blind Descent - PC (Steam)",
-      "price": "$10.80",
+      "price": "$10.83",
       "discount": "-32%",
-      "image": "https://gaming-cdn.com/images/products/19969/380x218/blind-descent-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/19969/380x218/blind-descent-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/19969-buy-blind-descent-pc-steam/",
       "release": null
     },
     {
       "title": "Dumpster Gang - PC (Steam)",
-      "price": "$7.45",
+      "price": "$7.47",
       "discount": "-25%",
-      "image": "https://gaming-cdn.com/images/products/23823/380x218/dumpster-gang-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/23823/380x218/dumpster-gang-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/23823-buy-dumpster-gang-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim - PC (Steam)",
-      "price": "$11.34",
-      "discount": "-43%",
-      "image": "https://gaming-cdn.com/images/products/23573/380x218/probably-stolen-cyberpunk-shopkeeper-sim-pc-steam-cover.jpg?v=1796414400",
-      "url": "https://www.instant-gaming.com/en/23573-buy-probably-stolen-cyberpunk-shopkeeper-sim-pc-steam/",
       "release": null
     }
   ],
   "preorders": [
     {
       "title": "Metro 2039 Deluxe Edition - PC (Steam)",
-      "price": "$75.67",
+      "price": "$75.85",
       "discount": "-24%",
-      "image": "https://gaming-cdn.com/images/products/24315/380x218/metro-2039-deluxe-edition-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/24315/380x218/metro-2039-deluxe-edition-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/24315-buy-metro-2039-deluxe-edition-pc-steam/",
       "release": "Pre-order\n                    \n\n                         3 February 2027"
     },
     {
       "title": "Attack on Titan 3 - A.O.T.3 Digital Deluxe Edition + Advanced access - XBOX Series X|S",
-      "price": "$75.67",
+      "price": "$75.85",
       "discount": "-22%",
-      "image": "https://gaming-cdn.com/images/products/24682/380x218/attack-on-titan-3-a-o-t-3-digital-deluxe-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/24682/380x218/attack-on-titan-3-a-o-t-3-digital-deluxe-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/24682-buy-attack-on-titan-3-a-o-t-3-digital-deluxe-edition-xbox-series-x-s-microsoft-store/",
       "release": "Pre-order\n                    \n\n                        In 2 days"
     },
     {
       "title": "Fable Premium Edition + Advanced access - PC & XBOX Series X|S (Microsoft Store)",
-      "price": "$75.46",
+      "price": "$75.63",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/22994/380x218/fable-premium-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/22994/380x218/fable-premium-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/22994-buy-fable-premium-edition-xbox-series-x-s-pc-microsoft-store/",
       "release": "Pre-order\n                    \n\n                        22 February 2027"
     }
@@ -112,97 +112,106 @@
   "bestsellers": [
     {
       "title": "Warhammer 40,000: Dawn of War IV - PC (Steam)",
-      "price": "$42.16",
+      "price": "$42.25",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
       "release": null
     },
     {
       "title": "Warhammer 40,000: Dawn of War IV Commander Edition - PC (Steam)",
-      "price": "$62.70",
+      "price": "$62.84",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/22688/380x218/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/22688/380x218/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/22688-buy-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/",
       "release": null
     },
     {
       "title": "PlayStation Store gift card 10$",
-      "price": "$9.29",
+      "price": "$9.31",
       "discount": "-7%",
-      "image": "https://gaming-cdn.com/images/products/4620/380x218/playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/4620/380x218/playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/4620-buy-playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states/",
       "release": null
     },
     {
       "title": "Roblox - 1000 Robux",
-      "price": "$11.34",
-      "discount": "-13%",
-      "image": "https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1796414400",
+      "price": "$11.37",
+      "discount": "-12%",
+      "image": "https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/22952-buy-roblox-1000-robux-pc/",
       "release": null
     },
     {
       "title": "Grand Theft Auto V Enhanced - PC (Rockstar)",
-      "price": "$10.58",
+      "price": "$10.61",
       "discount": "-65%",
-      "image": "https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/",
       "release": null
     },
     {
       "title": "Minecraft: Java & Bedrock Edition - PC",
-      "price": "$17.29",
+      "price": "$17.33",
       "discount": "-47%",
-      "image": "https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/442-buy-minecraft-java-and-bedrock-edition-pc/",
       "release": null
     },
     {
       "title": "Grand Theft Auto VI - XBOX Series X|S",
-      "price": "$70.27",
+      "price": "$70.43",
       "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
       "release": null
     },
     {
       "title": "Barotrauma - Home & Harbor Expansion - PC & Mac (Steam)",
-      "price": "$12.96",
+      "price": "$12.99",
       "discount": "-35%",
-      "image": "https://gaming-cdn.com/images/products/24677/380x218/barotrauma-home-and-harbor-expansion-pc-mac-steam-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/24677/380x218/barotrauma-home-and-harbor-expansion-pc-mac-steam-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/24677-buy-barotrauma-home-and-harbor-expansion-pc-mac-steam/",
       "release": null
     },
     {
       "title": "Red Dead Redemption 2: Ultimate Edition - PC (Rockstar)",
-      "price": "$18.80",
+      "price": "$18.84",
       "discount": "-81%",
-      "image": "https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1796414400",
+      "image": "https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1796450400",
       "url": "https://www.instant-gaming.com/en/5653-buy-red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar/",
       "release": null
     },
     {
-      "title": "Grand Theft Auto VI Ultimate Edition - XBOX Series X|S",
-      "price": "$85.40",
-      "discount": "-21%",
-      "image": "https://gaming-cdn.com/images/products/23073/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796414400",
-      "url": "https://www.instant-gaming.com/en/23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/",
+      "title": "Ready or Not: The Fifth Gate - PC (Steam)",
+      "price": "$8.55",
+      "discount": "-14%",
+      "image": "https://gaming-cdn.com/images/products/24748/380x218/ready-or-not-the-fifth-gate-pc-steam-cover.jpg?v=1796450400",
+      "url": "https://www.instant-gaming.com/en/24748-buy-ready-or-not-the-fifth-gate-pc-steam/",
       "release": null
     },
     {
-      "title": "EA Sports FC 27 - 12000 FC Points - XBOX One & XBOX Series X|S",
-      "price": "",
-      "discount": "",
-      "image": "https://gaming-cdn.com/images/products/23876/380x218/ea-sports-fc-27-12000-fc-points-xbox-series-x-s-xbox-one-microsoft-store-cover.jpg?v=1796414400",
-      "url": "https://www.instant-gaming.com/en/23876-buy-ea-sports-fc-27-12000-fc-points-xbox-series-x-s-xbox-one-microsoft-store/",
+      "title": "Grand Theft Auto VI Ultimate Edition - XBOX Series X|S",
+      "price": "$85.60",
+      "discount": "-21%",
+      "image": "https://gaming-cdn.com/images/products/23073/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796450400",
+      "url": "https://www.instant-gaming.com/en/23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/",
       "release": null
     }
   ],
   "reviews": [
     {
+      "game": "Darkest Dungeon II",
+      "game_image": "https://gaming-cdn.com/images/products/7783/450x258/darkest-dungeon-ii-pc-steam-cover.jpg?v=1796450400",
+      "game_url": "https://www.instant-gaming.com/en/7783-buy-darkest-dungeon-ii-pc-steam/",
+      "user": "WhatTheRickyyy",
+      "avatar": "https://gaming-cdn.com/images/avatars/32453086-1796029086.jpg",
+      "sentiment": "like",
+      "content": "Started playing this game just a couple days ago and MAN it's addicting. The heroes all have pretty interesting backstories, my personal favorite being Reynauld (the crusader), and the gameplay is extremely punishing but also rewarding. The game really teaches you to keep trying no matter how many times you fail"
+    },
+    {
       "game": "Grand Theft Auto V Enhanced",
-      "game_image": "https://gaming-cdn.com/images/products/4211/450x258/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796414400",
+      "game_image": "https://gaming-cdn.com/images/products/4211/450x258/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796450400",
       "game_url": "https://www.instant-gaming.com/en/4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/",
       "user": "TwentyTwoSwag",
       "avatar": "https://gaming-cdn.com/images/avatars/33030482-1795033432.jpg",
@@ -211,7 +220,7 @@
     },
     {
       "game": "Warhammer 40,000: Dawn of War IV",
-      "game_image": "https://gaming-cdn.com/images/products/20153/450x258/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796414400",
+      "game_image": "https://gaming-cdn.com/images/products/20153/450x258/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796450400",
       "game_url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
       "user": "gamer-52f68fc",
       "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
@@ -220,21 +229,12 @@
     },
     {
       "game": "Warhammer 40,000: Dawn of War IV Commander Edition",
-      "game_image": "https://gaming-cdn.com/images/products/22688/450x258/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796414400",
+      "game_image": "https://gaming-cdn.com/images/products/22688/450x258/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796450400",
       "game_url": "https://www.instant-gaming.com/en/22688-buy-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/",
       "user": "Tidle",
       "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
       "sentiment": "like",
       "content": "so far been playing this game for a bit now and it has been really fun i gives me the old dawn of war 1 vibes with base building but with the level of graphics from Dawn of war 2 as seeing certian units interact with each other."
-    },
-    {
-      "game": "RUINER",
-      "game_image": "https://gaming-cdn.com/images/products/2076/450x258/ruiner-pc-steam-cover.jpg?v=1796414400",
-      "game_url": "https://www.instant-gaming.com/en/2076-buy-ruiner-pc-steam/",
-      "user": "SambaL",
-      "avatar": "https://gaming-cdn.com/images/avatars/27742514-1746025891.jpg",
-      "sentiment": "like",
-      "content": "The game is pretty good, especially when it comes to its presentation. It also doesn't waste your time with too much dialogue and text and guides you in to the action pretty much from the get-go.\n\n\n\nUnfortunately the gunplay and melee combat didn't quite do it for me as it's very chaotic and overal didn't feel all that satisfying. Enemies and bosses will relentlessly swarm you with bullets flying everywhere while flashes of laser beam light will fill up your screen to the point where you simply loose track of what's going on. It's still very playable, it's just doesn't belong to some of the best top down shooters.\n\n\n\nI'd give it a 6,5 out of 10."
     }
   ],
   "weekly_deals": []
