@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T03:39:11.938Z",
-  "runId": "48220768067",
-  "runNumber": 397,
+  "generatedAt": "2026-12-09T20:52:07.465Z",
+  "runId": "48394996160",
+  "runNumber": 398,
   "repository": "nexuslinksfast/worker-nexus",
-  "actionsUrl": "https://github.com/nexuslinksfast/worker-nexus/actions/runs/48220768067",
+  "actionsUrl": "https://github.com/nexuslinksfast/worker-nexus/actions/runs/48394996160",
   "sources": [
     {
       "key": "steamrip",
@@ -12,7 +12,7 @@
       "updatedThisRun": true,
       "status": "healthy",
       "entries": 5121,
-      "dataUpdatedAt": "2026-12-09T03:39:11.947Z"
+      "dataUpdatedAt": "2026-12-09T20:52:07.474Z"
     },
     {
       "key": "fitgirl",
@@ -20,8 +20,8 @@
       "file": "fitgirl.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 6856,
-      "dataUpdatedAt": "2026-12-09T03:39:11.992Z"
+      "entries": 6879,
+      "dataUpdatedAt": "2026-12-09T20:52:07.519Z"
     },
     {
       "key": "freegog",
@@ -38,8 +38,8 @@
       "file": "onlinefix.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 2854,
-      "dataUpdatedAt": "2026-12-09T03:39:12.018Z"
+      "entries": 2855,
+      "dataUpdatedAt": "2026-12-09T20:52:07.545Z"
     },
     {
       "key": "onlinefix-fixes",
@@ -47,8 +47,8 @@
       "file": "onlinefix-fixes.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 671,
-      "dataUpdatedAt": "2026-12-09T03:39:12.019Z"
+      "entries": 672,
+      "dataUpdatedAt": "2026-12-09T20:52:07.546Z"
     },
     {
       "key": "iggames",
@@ -56,8 +56,8 @@
       "file": "iggames.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 8258,
-      "dataUpdatedAt": "2026-12-09T03:39:12.100Z"
+      "entries": 8264,
+      "dataUpdatedAt": "2026-12-09T20:52:07.636Z"
     },
     {
       "key": "insaneramzes",
@@ -65,8 +65,8 @@
       "file": "InsaneRamZes.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 3468,
-      "dataUpdatedAt": "2026-12-09T03:39:12.106Z"
+      "entries": 3517,
+      "dataUpdatedAt": "2026-12-09T20:52:07.643Z"
     },
     {
       "key": "instant-gaming",
@@ -75,7 +75,7 @@
       "updatedThisRun": true,
       "status": "healthy",
       "entries": 28,
-      "dataUpdatedAt": "2026-12-09T03:39:12.106Z"
+      "dataUpdatedAt": "2026-12-09T20:52:07.643Z"
     },
     {
       "key": "dodi",
@@ -83,8 +83,8 @@
       "file": "dodi.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 3088,
-      "dataUpdatedAt": "2026-12-09T03:39:12.118Z"
+      "entries": 3091,
+      "dataUpdatedAt": "2026-12-09T20:52:07.658Z"
     },
     {
       "key": "rexagames",
@@ -92,8 +92,8 @@
       "file": "rexagames.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 327,
-      "dataUpdatedAt": "2026-12-09T03:39:12.119Z"
+      "entries": 348,
+      "dataUpdatedAt": "2026-12-09T20:52:07.659Z"
     },
     {
       "key": "ankergames",
@@ -101,8 +101,8 @@
       "file": "ankergames.json",
       "updatedThisRun": true,
       "status": "healthy",
-      "entries": 2173,
-      "dataUpdatedAt": "2026-12-09T03:39:12.121Z"
+      "entries": 2176,
+      "dataUpdatedAt": "2026-12-09T20:52:07.661Z"
     }
   ],
   "summary": {
