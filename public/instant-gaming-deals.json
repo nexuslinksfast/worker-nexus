@@ -1,207 +1,218 @@
 {
-  "last_update": "2026-12-10T13:40:16+00:00",
+  "last_update": "2026-12-11T09:00:01+00:00",
   "hero": [
     {
       "title": "",
       "price": "",
       "discount": "",
-      "image": "https://gaming-cdn.com/images/marketing/banners/412/homepage/en/1920x620/homepage-en.jpg?v=1796910006",
-      "url": "https://www.instant-gaming.com/en/discord/"
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War IV",
-      "price": "$42.45",
-      "discount": "-29%",
-      "image": "https://gaming-cdn.com/img/products/20153/hcover/1920x620/20153.jpg?v=1796310243",
-      "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/"
+      "image": "https://gaming-cdn.com/images/marketing/banners/419/homepage/en/1920x620/homepage-en.jpg?v=1796979588",
+      "url": "https://www.instant-gaming.com/en/giveaway/christmas"
     }
   ],
   "trending": [
     {
       "title": "Warhammer 40,000: Dawn of War IV - PC (Steam)",
-      "price": "$42.45",
-      "discount": "-29%",
-      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796907600",
+      "price": "$42.22",
+      "discount": "-30%",
+      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
       "release": null
     },
     {
       "title": "Grand Theft Auto VI - XBOX Series X|S",
-      "price": "$70.75",
+      "price": "$70.37",
       "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796907600",
+      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
       "release": null
     },
     {
-      "title": "Guns of Eschaton - PC (Steam)",
-      "price": "$35.91",
-      "discount": "-28%",
-      "image": "https://gaming-cdn.com/images/products/23104/380x218/guns-of-eschaton-pc-steam-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/23104-buy-guns-of-eschaton-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Le Mans Ultimate - US Track Pack 3 - PC (Steam)",
-      "price": "$12.29",
-      "discount": "-39%",
-      "image": "https://gaming-cdn.com/images/products/24788/380x218/le-mans-ultimate-us-track-pack-3-pc-steam-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/24788-buy-le-mans-ultimate-us-track-pack-3-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Planet Coaster 2: Mechanical Marvels - PC (Steam)",
-      "price": "$11.42",
-      "discount": "-12%",
-      "image": "https://gaming-cdn.com/images/products/24766/380x218/planet-coaster-2-mechanical-marvels-pc-steam-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/24766-buy-planet-coaster-2-mechanical-marvels-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Phantom Blade Zero - PC (Steam)",
-      "price": "$50.83",
-      "discount": "-15%",
-      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/14205-buy-phantom-blade-zero-pc-steam/",
-      "release": null
-    },
-    {
       "title": "Ready or Not: The Fifth Gate - PC (Steam)",
-      "price": "$8.59",
-      "discount": "-14%",
-      "image": "https://gaming-cdn.com/images/products/24748/380x218/ready-or-not-the-fifth-gate-pc-steam-cover.jpg?v=1796907600",
+      "price": "$8.54",
+      "discount": "-15%",
+      "image": "https://gaming-cdn.com/images/products/24748/380x218/ready-or-not-the-fifth-gate-pc-steam-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/24748-buy-ready-or-not-the-fifth-gate-pc-steam/",
       "release": null
     },
     {
-      "title": "TROLLHEIM: GNOMES - PC (Steam)",
-      "price": "$17.95",
+      "title": "Abyssal Lapidary - PC (Steam)",
+      "price": "$12.98",
       "discount": "-28%",
-      "image": "https://gaming-cdn.com/images/products/24346/380x218/trollheim-gnomes-pc-steam-cover.jpg?v=1796907600",
+      "image": "https://gaming-cdn.com/images/products/24370/380x218/abyssal-lapidary-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/24370-buy-abyssal-lapidary-pc-steam/",
+      "release": null
+    },
+    {
+      "title": "over the hill - PC (Steam)",
+      "price": "$13.63",
+      "discount": "-45%",
+      "image": "https://gaming-cdn.com/images/products/19403/380x218/over-the-hill-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/19403-buy-over-the-hill-pc-steam/",
+      "release": null
+    },
+    {
+      "title": "Phantom Blade Zero - PC (Steam)",
+      "price": "$50.56",
+      "discount": "-16%",
+      "image": "https://gaming-cdn.com/images/products/14205/380x218/phantom-blade-zero-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/14205-buy-phantom-blade-zero-pc-steam/",
+      "release": null
+    },
+    {
+      "title": "Guns of Eschaton - PC (Steam)",
+      "price": "$35.72",
+      "discount": "-29%",
+      "image": "https://gaming-cdn.com/images/products/23104/380x218/guns-of-eschaton-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/23104-buy-guns-of-eschaton-pc-steam/",
+      "release": null
+    },
+    {
+      "title": "TROLLHEIM: GNOMES - PC (Steam)",
+      "price": "$17.86",
+      "discount": "-29%",
+      "image": "https://gaming-cdn.com/images/products/24346/380x218/trollheim-gnomes-pc-steam-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/24346-buy-trollheim-gnomes-pc-steam/",
       "release": null
     },
     {
-      "title": "Jurassic World Evolution 3: Sanctuary Expansion - PC (Steam)",
-      "price": "$16.86",
-      "discount": "-16%",
-      "image": "https://gaming-cdn.com/images/products/24715/380x218/jurassic-world-evolution-3-sanctuary-expansion-pc-steam-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/24715-buy-jurassic-world-evolution-3-sanctuary-expansion-pc-steam/",
+      "title": "Star Wars: Galactic Racer - PC (Steam)",
+      "price": "$33.88",
+      "discount": "-44%",
+      "image": "https://gaming-cdn.com/images/products/21378/380x218/star-wars-galactic-racer-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/21378-buy-star-wars-galactic-racer-pc-steam/",
       "release": null
     }
   ],
   "preorders": [
     {
       "title": "Metro 2039 Deluxe Edition - PC (Steam)",
-      "price": "$76.19",
+      "price": "$75.79",
       "discount": "-24%",
-      "image": "https://gaming-cdn.com/images/products/24315/380x218/metro-2039-deluxe-edition-pc-steam-cover.jpg?v=1796907600",
+      "image": "https://gaming-cdn.com/images/products/24315/380x218/metro-2039-deluxe-edition-pc-steam-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/24315-buy-metro-2039-deluxe-edition-pc-steam/",
       "release": "Pre-order\n                    \n\n                         3 February 2027"
     },
     {
-      "title": "Fable - PC & XBOX Series X|S (Microsoft Store)",
-      "price": "$53.33",
+      "title": "Fable Premium Edition + Advanced access - PC & XBOX Series X|S (Microsoft Store)",
+      "price": "$75.57",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/22985/380x218/fable-pc-xbox-series-x-s-microsoft-store-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/22985-buy-fable-pc-xbox-series-x-s-microsoft-store/",
+      "image": "https://gaming-cdn.com/images/products/22994/380x218/fable-premium-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/22994-buy-fable-premium-edition-xbox-series-x-s-pc-microsoft-store/",
       "release": "Pre-order\n                    \n\n                        22 February 2027"
     }
   ],
   "bestsellers": [
     {
+      "title": "Assetto Corsa - PC (Steam)",
+      "price": "$3.78",
+      "discount": "-81%",
+      "image": "https://gaming-cdn.com/images/products/1263/380x218/assetto-corsa-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/1263-buy-assetto-corsa-pc-steam/",
+      "release": null
+    },
+    {
       "title": "Roblox - 1000 Robux",
-      "price": "$11.42",
-      "discount": "-13%",
-      "image": "https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1796907600",
+      "price": "$11.36",
+      "discount": "-12%",
+      "image": "https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/22952-buy-roblox-1000-robux-pc/",
       "release": null
     },
     {
       "title": "Warhammer 40,000: Dawn of War IV - PC (Steam)",
-      "price": "$42.45",
-      "discount": "-29%",
-      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796907600",
+      "price": "$42.22",
+      "discount": "-30%",
+      "image": "https://gaming-cdn.com/images/products/20153/380x218/warhammer-40-000-dawn-of-war-iv-pc-steam-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/20153-buy-warhammer-40-000-dawn-of-war-iv-pc-steam/",
       "release": null
     },
     {
-      "title": "Minecraft: Java & Bedrock Edition - PC",
-      "price": "$17.41",
-      "discount": "-47%",
-      "image": "https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/442-buy-minecraft-java-and-bedrock-edition-pc/",
-      "release": null
-    },
-    {
       "title": "PlayStation Store gift card 10$",
-      "price": "$9.24",
-      "discount": "-8%",
-      "image": "https://gaming-cdn.com/images/products/4620/380x218/playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states-cover.jpg?v=1796907600",
+      "price": "$9.30",
+      "discount": "-7%",
+      "image": "https://gaming-cdn.com/images/products/4620/380x218/playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/4620-buy-playstation-store-gift-card-10-10-card-playstation-4-playstation-5-game-playstation-store-united-states/",
       "release": null
     },
     {
+      "title": "Minecraft: Java & Bedrock Edition - PC",
+      "price": "$17.31",
+      "discount": "-47%",
+      "image": "https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/442-buy-minecraft-java-and-bedrock-edition-pc/",
+      "release": null
+    },
+    {
       "title": "Grand Theft Auto V Enhanced - PC (Rockstar)",
-      "price": "$10.66",
-      "discount": "-64%",
-      "image": "https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796907600",
+      "price": "$10.60",
+      "discount": "-65%",
+      "image": "https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/",
       "release": null
     },
     {
       "title": "Red Dead Redemption 2: Ultimate Edition - PC (Rockstar)",
-      "price": "$18.93",
+      "price": "$18.83",
       "discount": "-81%",
-      "image": "https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1796907600",
+      "image": "https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/5653-buy-red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar/",
       "release": null
     },
     {
-      "title": "Guild Wars 2: 2000 Gems (Ncsoft)",
-      "price": "$21.76",
-      "discount": "-20%",
-      "image": "https://gaming-cdn.com/images/products/141/380x218/guild-wars-2-2000-gems-pc-ncsoft-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/141-buy-guild-wars-2-2000-gems-pc-ncsoft/",
+      "title": "Assetto Corsa Evo - PC (Steam)",
+      "price": "",
+      "discount": "",
+      "image": "https://gaming-cdn.com/images/products/13807/380x218/assetto-corsa-evo-pc-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/13807-buy-assetto-corsa-evo-pc-steam/",
       "release": null
     },
     {
       "title": "Grand Theft Auto VI - XBOX Series X|S",
-      "price": "$70.75",
+      "price": "$70.37",
       "discount": "-19%",
-      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796907600",
+      "image": "https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/",
       "release": null
     },
     {
       "title": "Warhammer 40,000: Dawn of War IV Commander Edition - PC (Steam)",
-      "price": "$63.13",
+      "price": "$62.79",
       "discount": "-30%",
-      "image": "https://gaming-cdn.com/images/products/22688/380x218/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796907600",
+      "image": "https://gaming-cdn.com/images/products/22688/380x218/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796976000",
       "url": "https://www.instant-gaming.com/en/22688-buy-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/",
       "release": null
     },
     {
-      "title": "Assetto Corsa Evo - PC (Steam)",
-      "price": "$28.29",
-      "discount": "-29%",
-      "image": "https://gaming-cdn.com/images/products/13807/380x218/assetto-corsa-evo-pc-steam-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/13807-buy-assetto-corsa-evo-pc-steam/",
-      "release": null
-    },
-    {
-      "title": "Red Dead Redemption 2 - PC (Rockstar)",
-      "price": "$14.14",
-      "discount": "-78%",
-      "image": "https://gaming-cdn.com/images/products/5679/380x218/red-dead-redemption-2-pc-game-rockstar-cover.jpg?v=1796907600",
-      "url": "https://www.instant-gaming.com/en/5679-buy-red-dead-redemption-2-pc-game-rockstar/",
+      "title": "Warhammer 40,000: Rogue Trader - Season Pass 2 - PC & Mac (Steam)",
+      "price": "$16.99",
+      "discount": "-43%",
+      "image": "https://gaming-cdn.com/images/products/19387/380x218/warhammer-40-000-rogue-trader-season-pass-2-pc-mac-steam-cover.jpg?v=1796976000",
+      "url": "https://www.instant-gaming.com/en/19387-buy-warhammer-40-000-rogue-trader-season-pass-2-pc-mac-steam/",
       "release": null
     }
   ],
   "reviews": [
     {
+      "game": "Far Cry 6 Deluxe Edition",
+      "game_image": "https://gaming-cdn.com/images/products/13437/450x258/far-cry-6-deluxe-edition-deluxe-edition-pc-game-ubisoft-connect-europe-cover.jpg?v=1796976000",
+      "game_url": "https://www.instant-gaming.com/en/13437-buy-far-cry-6-deluxe-edition-deluxe-edition-pc-game-ubisoft-connect-europe/",
+      "user": "gamer-3b6b53f",
+      "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
+      "sentiment": "dislike",
+      "content": "Hello, i'm relitivley new to you're service and i am happy with the games exept Far Cry 6. As you probably know Ubisoft Connect is the WORST launcher for games, not like steam so i guess on behalf of a lot of us please make games with other options than ubisoft. It's a bit late to ask for a refund to get for another game on your site"
+    },
+    {
+      "game": "Subnautica",
+      "game_image": "https://gaming-cdn.com/images/products/1003/450x258/subnautica-pc-mac-steam-cover.jpg?v=1796976000",
+      "game_url": "https://www.instant-gaming.com/en/1003-buy-subnautica-pc-mac-steam/",
+      "user": "gamer-46d9750",
+      "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
+      "sentiment": "like",
+      "content": "Loved the game, it's epic, exactly what I was hoping for, I can't say too much without spoiling it for ppl but it's SO WORTH IT to buy, the game is amazing, wonderful graphics, teases you with peace then terror, the story is deep asf, it's just awesome, ty instant gaming for the availability esp this time of year, yall come thru fr ❤️"
+    },
+    {
       "game": "Grand Theft Auto VI Ultimate Edition",
-      "game_image": "https://gaming-cdn.com/images/products/23073/450x258/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796907600",
+      "game_image": "https://gaming-cdn.com/images/products/23073/450x258/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796976000",
       "game_url": "https://www.instant-gaming.com/en/23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/",
       "user": "gamer-2270138",
       "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
@@ -210,30 +221,12 @@
     },
     {
       "game": "Cronos: Lazarus",
-      "game_image": "https://gaming-cdn.com/images/products/22761/450x258/cronos-lazarus-pc-steam-cover.jpg?v=1796907600",
+      "game_image": "https://gaming-cdn.com/images/products/22761/450x258/cronos-lazarus-pc-steam-cover.jpg?v=1796976000",
       "game_url": "https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/",
       "user": "DanielClark",
       "avatar": "https://gaming-cdn.com/images/avatars/11582264-1673946674.jpg",
       "sentiment": "like",
       "content": "I was really looking forward to this DLC. I was hoping it would finally give us some answers and expand the story of Cronos: The New Dawn. Unfortunately, after playing through it in about 3.5 hours, I was left with mixed feelings.\n\n\n\nDon't get me wrong, I enjoyed it, but once again, we're dealing with a closed time loop. Seriously, how many times can we go around in circles? ? I was expecting something that would move the story forward and give us a better understanding of this universe. Instead, we got another trip through the temporal washing machine.\n\n\n\nHonestly, I have no idea where the developers could take this story if they decide to make another game. I'm genuinely curious, but also a little confused about what direction the franchise is supposed to go in.\n\n\n\nOne thing that's hard to ignore is that the DLC feels noticeably cheaper than the main game. Some animations look pretty rough, and the overall presentation doesn't quite have the same quality. You can definitely feel the smaller budget here.\n\n\n\nBut let's be fair: this DLC costs just €10. And for that price, I really can't complain too much. It offers a few more hours in this interesting universe, and that's perfectly fine for the money.\n\n\n\nDespite its flaws and my mixed feelings about the story, I genuinely enjoyed it. I just wish it had gone a little further with the narrative.\n\n\n\nIf you're a fan of the Cronos universe, I definitely recommend giving this DLC a try. Just keep your expectations in check, and don't expect all the mysteries to be solved.\n\n\n\nMy score: 7.5/10"
-    },
-    {
-      "game": "The Sims 4 Sleek Bathroom Kit",
-      "game_image": "https://gaming-cdn.com/images/products/19363/450x258/the-sims-4-sleek-bathroom-kit-pc-mac-ea-app-cover.jpg?v=1796907600",
-      "game_url": "https://www.instant-gaming.com/en/19363-buy-the-sims-4-sleek-bathroom-kit-pc-mac-ea-app/",
-      "user": "gamer-8340957",
-      "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
-      "sentiment": "like",
-      "content": "Eh, I only buy them now because I have a flaw: I can't play if it says I don't own this or that, like the worlds or download houses from the gallery. So I buy it here to not give EA money directly. That feels so wrong now."
-    },
-    {
-      "game": "Grand Theft Auto VI Ultimate Edition",
-      "game_image": "https://gaming-cdn.com/images/products/23073/450x258/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1796907600",
-      "game_url": "https://www.instant-gaming.com/en/23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/",
-      "user": "gamer-1f0e34",
-      "avatar": "https://gaming-cdn.com/themes/igv2/images/avatar2.svg",
-      "sentiment": "like",
-      "content": "Love the deal I got here on it. The game itself, not so much. Still a good game, lots to do, but it feels more like Dating Game: Americas Most Wanted Edition. Lucia is a thorn in my side and I wish I could leave her worthless butt in prison and finish the game with Jason. But overall I like the game but I probably won't go through it more than once. So I'm going to try to get it all done in one go."
     }
   ],
   "weekly_deals": []
